@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #111;
+  color: #eee;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: #000;
+}
+
+.logo {
+  color: #fff;
+  font-size: 24px;
+}
+
+.logo span {
+  color: #999;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a,
+.cart {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+/* HERO */
+.hero {
+  height: 80vh;
+  background: linear-gradient(to right, #000, #333);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #bbb;
+}
+
+.hero button {
+  padding: 12px 30px;
+  border: none;
+  background: #fff;
+  color: #000;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.hero button:hover {
+  background: #ccc;
+}
+
+/* COLLECTION */
+.collection {
+  padding: 70px 60px;
+  text-align: center;
+}
+
+.collection h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: #1c1c1c;
+  border-radius: 15px;
+  padding: 20px;
+  transition: 0.3s;
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.card h3 {
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #aaa;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+/* CONTACT */
+.contact {
+  background: #0f0f0f;
+  padding: 60px;
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 20px;
+}
+
+/* Ensure footer stays at bottom */
+html, body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1; /* pushes footer down */
+}
+
+footer {
+  background: #000;
+  padding: 15px;
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+}
+
+
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .hero h2 {
+    font-size: 34px;
+  }
+}

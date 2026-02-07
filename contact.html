@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Noir Soles | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Extra styling just for contact page layout */
+    .contact-container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      max-width: 1000px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .contact-info {
+      color: #ccc;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: none;
+      border-radius: 8px;
+      background: #1c1c1c;
+      color: #eee;
+      font-size: 14px;
+    }
+
+    .contact-form button {
+      padding: 12px 25px;
+      border: none;
+      background: #fff;
+      color: #000;
+      font-weight: 600;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background: #ccc;
+    }
+
+    @media (max-width: 768px) {
+      .contact-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1 class="logo">NOIR<span>SOLES</span></h1>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="collection.html">Collection</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li class="cart">🛒 Cart (0)</li>
+    </ul>
+  </nav>
+
+  <!-- CONTACT SECTION -->
+  <section class="contact">
+    <h2>Get in Touch</h2>
+    <div class="contact-container">
+      
+      <!-- Contact Info -->
+      <div class="contact-info">
+        <p><strong>Email:</strong> support@noirsoles.com</p>
+        <p><strong>Phone:</strong> +91 98765 43210</p>
+        <p><strong>Location:</strong> Bengaluru, India</p>
+        <p>We’re here to help with product inquiries, orders, or collaborations. Reach out anytime!</p>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form">
+        <form action="https://formspree.io/f/yourFormID" method="POST">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+          <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 NOIR SOLES | Free Shipping | Secure Payment | 24/7 Support</p>
+  </footer>
+
+</body>
+</html>
+
